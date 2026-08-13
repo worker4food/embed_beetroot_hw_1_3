@@ -4,9 +4,11 @@
 
 // Blue+Red+Blue (BRB)
 //
-//         +-- [A(+) Blue LED K(-)] -- [ 220 Ohm ] -- GND
-// pin7 ---+-- [K(-) Red LED  A(+)] -- [ 220 Ohm ] -- +3.3V
-//         +-- [A(+) Blue LED K(-)] -- [ 220 Ohm ] -- GND
+//         +-- [A(+) Blue LED K(-)] --+
+// pin7 ---+                          +-- [ 220 Ohm ] -- GND
+//         +-- [A(+) Blue LED K(-)] --+
+//         |
+//         +-- [K(-) Red LED  A(+)] ----- [ 220 Ohm ] -- +3.3V
 
 // 3 white LEDs (Trio)
 //
